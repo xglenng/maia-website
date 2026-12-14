@@ -178,3 +178,17 @@
 @media (max-width: 740px) {
   .plan-grid { grid-template-columns: minmax(0, 1fr); }
 }
+
+/* Keep public plan details aligned with the Maia app billing catalog. */
+.plan-card .plan-price{margin-top:0}
+.plan-card .plan-renewal{font-size:.875rem;color:#665950}
+.plan-features{padding-left:1.15rem;margin:.4rem 0;line-height:1.55;font-size:1rem}
+.plan-features li+li{margin-top:.3rem}
+.plan-card .plan-exclusion{font-size:.875rem;line-height:1.5}
+.plan-card .plan-cta{margin-top:auto;text-align:center;justify-content:center;font-size:1rem}
+.plan-addon{border-top:1px solid #ded6cf;padding-top:1rem;margin-top:.5rem;font-size:1rem;line-height:1.5}
+.plan-addon strong{display:block;font-size:1rem}.plan-card .plan-addon p{font-size:.875rem;margin:.4rem 0}
+.plan-addon a{font-weight:700;text-underline-offset:3px}
+
+.demo-tools-gallery{display:grid;grid-template-columns:repeat(2,minmax(0,430px));justify-content:center;gap:24px;margin:38px 0 72px}.demo-tools-gallery figcaption{font-size:.875rem}
+@media(max-width:600px){.demo-tools-gallery{grid-template-columns:minmax(0,430px)}}
