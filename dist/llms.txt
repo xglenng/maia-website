@@ -1,0 +1,18 @@
+# Maia Front Desk
+
+> Booking, messaging and optional AI replies for independent appointment-based businesses.
+
+Maia AI can draft replies for review or automatically respond on configured messaging channels. Providers set their services, prices and availability. Starter is $30/month, Professional is $69/month and Premium is $129/month. Starter and Professional offer a $50/month AI add-on.
+
+## Key pages
+
+- [Homepage](https://maia.gavakatasoftware.com/)
+- [Pricing](https://maia.gavakatasoftware.com/#pricing)
+- [Interactive demo](https://maia.gavakatasoftware.com/#demo)
+- [Privacy Policy](https://gavakatasoftware.com/privacy/)
+
+## Comparisons
+
+- [Maia vs GlossGenius Reception](https://maia.gavakatasoftware.com/vs/glossgenius-reception/)
+- [Maia vs Fresha AI Concierge](https://maia.gavakatasoftware.com/vs/fresha-concierge/)
+- [Maia vs handling bookings by hand](https://maia.gavakatasoftware.com/vs/manual-booking/)

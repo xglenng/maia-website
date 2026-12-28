@@ -192,3 +192,16 @@
 
 .demo-tools-gallery{display:grid;grid-template-columns:repeat(2,minmax(0,430px));justify-content:center;gap:24px;margin:38px 0 72px}.demo-tools-gallery figcaption{font-size:.875rem}
 @media(max-width:600px){.demo-tools-gallery{grid-template-columns:minmax(0,430px)}}
+
+.audit-faq{max-width:760px;margin-inline:auto}
+.audit-faq details{border-bottom:1px solid #d6d5cb}
+.audit-faq summary{padding:14px 0;min-height:44px;cursor:pointer;font-weight:700}
+.audit-faq p{margin:0 0 16px}
+.comparison{max-width:850px;padding-block:54px}
+.comparison section{margin-block:32px}
+.comparison li+li{margin-top:12px}
+@media(max-width:600px){
+  header .login,.hero .actions a,.sample-prompts button,.sample-slots button,.sample-tabs button,.sample-reset{min-height:44px}
+  header .login,.hero .actions a{display:inline-flex;align-items:center}
+  .sample-composer input{font-size:16px;min-height:44px}
+}
