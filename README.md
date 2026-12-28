@@ -21,3 +21,11 @@ python3 scripts/sync-pages.py
 ```
 
 A GitHub push updates GitHub Pages only. Sites publishing is separate. The Maia application runs on Render at https://app.maia.gavakatasoftware.com.
+
+## SEO publishing
+
+Run `python3 scripts/sync-pages.py` after editing pages. It mirrors the HTML for GitHub Pages and creates the sitemap and robots file for both outputs. Update a page’s `last-modified` metadata only after a substantive change. Keep that date stable when rebuilding or mirroring.
+
+The security policy in `dist/_headers` uses the static-host headers format. GitHub Pages does not apply this file. Configure the headers at the public domain’s edge if the origin cannot set them. Keep CSP report-only while reviewing browser violations, and verify that HTTP redirects to HTTPS before enabling HSTS with subdomains.
+
+The public IndexNow verification file lives at the home domain root. Use its filename without the extension as the key. Run `INDEXNOW_KEY=<key> python3 scripts/submit-indexnow.py` once the new sitemap is live. The script verifies the live key and sitemap before sending a single request.
