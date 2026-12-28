@@ -199,6 +199,7 @@
 .audit-faq p{margin:0 0 16px}
 .comparison{max-width:850px;padding-block:54px}
 .comparison section{margin-block:32px}
+.comparison-visual{width:min(100%, 440px);margin-block:24px}
 .comparison li+li{margin-top:12px}
 @media(max-width:600px){
   header .login,.hero .actions a,.sample-prompts button,.sample-slots button,.sample-tabs button,.sample-reset{min-height:44px}
