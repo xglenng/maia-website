@@ -6,13 +6,13 @@ Maia AI can draft replies for review or automatically respond on configured mess
 
 ## Key pages
 
-- [Homepage](https://maia.gavakatasoftware.com/)
-- [Pricing](https://maia.gavakatasoftware.com/#pricing)
-- [Interactive demo](https://maia.gavakatasoftware.com/#demo)
+- [Homepage](https://maiabooking.com/)
+- [Pricing](https://maiabooking.com/#pricing)
+- [Interactive demo](https://maiabooking.com/#demo)
 - [Privacy Policy](https://gavakatasoftware.com/privacy/)
 
 ## Comparisons
 
-- [Maia vs GlossGenius Reception](https://maia.gavakatasoftware.com/vs/glossgenius-reception/)
-- [Maia vs Fresha AI Concierge](https://maia.gavakatasoftware.com/vs/fresha-concierge/)
-- [Maia vs handling bookings by hand](https://maia.gavakatasoftware.com/vs/manual-booking/)
+- [Maia vs GlossGenius Reception](https://maiabooking.com/vs/glossgenius-reception/)
+- [Maia vs Fresha AI Concierge](https://maiabooking.com/vs/fresha-concierge/)
+- [Maia vs handling bookings by hand](https://maiabooking.com/vs/manual-booking/)

@@ -5,7 +5,7 @@ from xml.etree import ElementTree
 
 root = Path(__file__).resolve().parent.parent
 dist = root / "dist"
-site_url = "https://maia.gavakatasoftware.com"
+site_url = "https://maiabooking.com"
 sitemap_namespace = "http://www.sitemaps.org/schemas/sitemap/0.9"
 
 

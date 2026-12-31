@@ -7,7 +7,7 @@ from urllib.parse import urlparse
 from urllib.request import Request, urlopen
 from xml.etree import ElementTree
 
-host = "maia.gavakatasoftware.com"
+host = "maiabooking.com"
 key = os.environ.get("INDEXNOW_KEY", "")
 if not re.fullmatch(r"[a-zA-Z0-9-]{8,128}", key):
     raise SystemExit("Set INDEXNOW_KEY to the value of the published verification file.")
