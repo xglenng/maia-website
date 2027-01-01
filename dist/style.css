@@ -166,7 +166,7 @@
   font-weight: 700;
 }
 .plan-featured .plan-tag { background: #79483b; color: #fff; }
-.plan-card .plan-price { margin-top: auto; padding-top: .45rem; }
+.plan-card .plan-price { padding-top: .45rem; }
 .plan-price strong { font-size: clamp(2rem, 4vw, 3rem); line-height: 1; }
 .plan-usage { margin: .25rem 0 0; padding: .35rem .65rem; border-radius: .6rem; background: #f4ede8; }
 .plan-usage div { display: flex; justify-content: space-between; gap: .5rem; padding: .4rem 0; font-size: .875rem; }
@@ -180,15 +180,29 @@
 }
 
 /* Keep public plan details aligned with the Maia app billing catalog. */
-.plan-card .plan-price{margin-top:0}
 .plan-card .plan-renewal{font-size:.875rem;color:#665950}
 .plan-features{padding-left:1.15rem;margin:.4rem 0;line-height:1.55;font-size:1rem}
 .plan-features li+li{margin-top:.3rem}
 .plan-card .plan-exclusion{font-size:.875rem;line-height:1.5}
-.plan-card .plan-cta{margin-top:auto;text-align:center;justify-content:center;font-size:1rem}
+.plan-card .plan-cta{text-align:center;justify-content:center;font-size:1rem}
 .plan-addon{border-top:1px solid #ded6cf;padding-top:1rem;margin-top:.5rem;font-size:1rem;line-height:1.5}
 .plan-addon strong{display:block;font-size:1rem}.plan-card .plan-addon p{font-size:.875rem;margin:.4rem 0}
 .plan-addon a{font-weight:700;text-underline-offset:3px}
+
+/* Share pricing rows across the comparison cards while they are side by side. */
+@media (width > 740px) {
+  @supports (grid-template-rows: subgrid) {
+    .plan-card {
+      display: grid;
+      grid-row: span 10;
+      grid-template-rows: subgrid;
+      align-items: start;
+    }
+
+    .plan-card .plan-tag { justify-self: start; }
+    .plan-card .plan-usage { align-self: stretch; }
+  }
+}
 
 .demo-tools-gallery{display:grid;grid-template-columns:repeat(2,minmax(0,430px));justify-content:center;gap:24px;margin:38px 0 72px}.demo-tools-gallery figcaption{font-size:.875rem}
 @media(max-width:600px){.demo-tools-gallery{grid-template-columns:minmax(0,430px)}}
